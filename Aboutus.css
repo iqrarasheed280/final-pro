@@ -1,0 +1,302 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+section {
+  padding: 4rem 1.5rem;
+}
+
+/* ============================================================
+   ABOUT US SECTION
+   ============================================================ */
+.about-container {
+  max-width: 1100px;
+  min-height: 450px;
+  background-color: #ee745b;
+  color: white;
+  border-radius: 16px;
+  margin: auto;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.about-container img {
+  width: 50%;
+  object-fit: cover;
+}
+
+.about-text {
+  width: 50%;
+  padding: 3rem;
+  
+}
+
+.about-text h2 {
+  font-size: 2.6rem;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  line-height: 1.7;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/*
+.au-circles {
+    position: absolute;
+    display: flex;
+    left: 0;
+    bottom: 0;
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle, #e4593e, rgba(255,255,255,0));
+    border-radius: 50%;
+    z-index: -1;
+    opacity: 0.5;
+    
+}
+
+/* ============================================================
+   WORLD-CLASS TALENT SECTION
+   ============================================================ */
+.world-class {
+    max-width: 1100px;
+    min-height: 400px;
+  margin: auto;
+  background: #fae5e2;
+  border-radius: 16px;
+  display: flex;
+  overflow: hidden;
+  align-items: stretch;
+}
+
+.world-class-container {
+    
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* LEFT IMAGE 45% */
+.wc-image {
+    flex: 0 0 40%;
+     width: 1000px;
+}
+
+.wc-image img {
+    width: 100%;
+  height: 450px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* RIGHT TEXT 55% */
+.wc-text {
+    flex: 0 0 60%;
+    width: 50%;
+  padding: 3rem;
+}
+
+.wc-text h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: #E76F51;
+}
+
+.wc-text p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+/* ===== SOFT BACKGROUND CIRCLES (like the Real Deal section) ===== */
+.wc-circles {
+    position: absolute;
+    display: flex;
+    left: 0;
+    bottom: 0;
+    width: 600px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(180, 168, 168, 0.45), rgba(255,255,255,0));
+    border-top-right-radius: 40%;
+    border-bottom-right-radius: 40%;
+  
+    border-top-left-radius: 40%;
+    z-index: -1;
+    transform: translate(20%, 20%);
+}
+/*
+.wc-circles::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(circle, rgba(240,200,200,0.45), rgba(255,255,255,0));
+    border-radius: 50%;
+    top: 120px;
+    right: 80px;
+}
+
+
+/* ============================================================
+   LOCATIONS SECTION
+   ============================================================ */
+
+.locations {
+  text-align: center;
+  background: white;
+}
+
+.locations h2 {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+}
+
+.location-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.location {
+  text-align: center;
+}
+
+.location img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.location h3 {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+.location button {
+  background-color: #ee745b;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.location button:hover {
+  background-color: #e96c5d;
+}
+
+
+
+/* ============================================================
+   THE REAL DEAL SECTION
+   ============================================================ */
+.real-deal {
+  max-width: 1100px;
+  min-height: 450px;
+  margin: auto;
+  background: #fae5e2;
+  border-radius: 16px;
+  display: flex;
+  overflow: hidden;
+  align-items: stretch;
+}
+
+.real-deal-text {
+  width: 50%;
+  padding: 3rem;
+}
+
+.real-deal-text h3 {
+  font-size: 2.4rem;
+  color: #ee745b;
+  margin-bottom: 1rem;
+}
+
+.real-deal-text p {
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.real-deal-img {
+  width: 50%;
+}
+
+.real-deal-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+/* ============================================================
+   RESPONSIVE DESIGN
+   ============================================================ */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .about-container,
+  .real-deal {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-container img,
+  .real-deal-img img {
+    width: 100%;
+    height: 300px;
+  }
+
+  .about-text,
+  .real-deal-text {
+    width: 100%;
+    padding: 2rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .about-text h2,
+  .real-deal-text h3,
+  .world-class-container h3 {
+    font-size: 1.9rem;
+  }
+
+  .location-grid {
+    flex-direction: column;
+  }
+
+  .location img {
+    width: 90px;
+    height: 90px;
+  }
+
+  /* ===== RESPONSIVE MOBILE ===== */
+
+    .world-class-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .wc-image,
+    .wc-text {
+        flex: 0 0 100%;
+    }
+}
+
